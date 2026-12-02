@@ -1,6 +1,14 @@
 
 # 🧩 MatchDev Puzzle
+# Acesso ao MatchDev Puzzle
 
+O projeto está disponível gratuitamente para acesso online, sem necessidade de instalação.
+
+*[Jogar MatchDev Puzzle](https://matchdev-puzzle.onrender.com)*
+
+A aplicação está hospedada no Render, utilizando Python, Flask e Gunicorn.
+
+Por utilizar uma hospedagem gratuita, o primeiro acesso após um período de inatividade poderá demorar cerca de um minuto.
 # Sobre o projeto
 
 O MatchDev Puzzle é uma ferramenta educacional interativa
@@ -101,34 +109,6 @@ A pontuação máxima por categoria é de 9 pontos.
     ├── requirements.txt
     ├── .gitignore
     └── README.md
-
-# Como executar o projeto
-
-É necessário possuir o Python instalado.
-
-Clone o repositório:
-
-    git clone https://github.com/arthurfg3/MatchDev-Puzzle.git
-
-Entre na pasta do projeto:
-
-    cd MatchDev-Puzzle
-
-Crie um ambiente virtual:
-
-    python -m venv .venv
-
-Instale as dependências no Windows:
-
-    .venv\Scripts\python.exe -m pip install -r requirements.txt
-
-Execute o servidor:
-
-    .venv\Scripts\python.exe app.py
-
-Acesse no navegador:
-
-    http://127.0.0.1:5000
 
 # Limitações atuais
 
