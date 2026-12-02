@@ -1,7 +1,7 @@
 
 # 🧩 MatchDev Puzzle
 
-## Sobre o projeto
+# Sobre o projeto
 
 O MatchDev Puzzle é uma ferramenta educacional interativa
 desenvolvida para auxiliar estudantes na aprendizagem de
@@ -11,15 +11,15 @@ O projeto utiliza a metodologia de Parsons Problems,
 na qual o estudante precisa reorganizar blocos de código
 para construir uma solução correta.
 
-## Objetivo
+# Objetivo
 
 Desenvolver o raciocínio lógico e facilitar a compreensão
 da estrutura dos algoritmos de maneira interativa.
 
-## Funcionalidades
+# Funcionalidades
 
 - Menu interativo.
-- Banco com 18 desafios.
+- Banco com 60 desafios.
 - Três categorias de conteúdo.
 - Dois níveis de dificuldade.
 - Três desafios por conteúdo e dificuldade.
@@ -33,19 +33,19 @@ da estrutura dos algoritmos de maneira interativa.
 - Tela de resultado final.
 - Possibilidade de jogar novamente.
 
-## Banco de questões
+# Banco de questões
 
 | Conteúdo | Fácil | Difícil | Total |
-| --- | --- | --- | --- |
-| Variáveis e operações | 3 | 3 | 6 |
-| Condicionais | 3 | 3 | 6 |
-| Repetições | 3 | 3 | 6 |
-| Total | 9 | 9 | 18 |
 
-## Sistema de pontuação
+| Variáveis e operações | 10 | 10 | 20 |
+| Condicionais | 10 | 10 | 20 |
+| Repetições | 10 | 10 | 20 |
+| Total | 30 | 30 | 60 |
+
+# Sistema de pontuação
 
 | Desempenho | Pontos |
-| --- | --- |
+
 | Acerto na primeira tentativa | 3 |
 | Acerto na segunda tentativa | 2 |
 | Acerto na terceira tentativa | 1 |
@@ -53,7 +53,7 @@ da estrutura dos algoritmos de maneira interativa.
 
 A pontuação máxima por categoria é de 9 pontos.
 
-## Tecnologias utilizadas
+# Linguagens e  utilizadas
 
 - Python
 - Flask
@@ -64,7 +64,7 @@ A pontuação máxima por categoria é de 9 pontos.
 - Git
 - GitHub
 
-## Conceitos de APC utilizados
+# Conceitos de APC utilizados
 
 - Variáveis e operadores
 - Strings
@@ -75,7 +75,7 @@ A pontuação máxima por categoria é de 9 pontos.
 - Dicionários
 - Validação de dados
 
-## Recursos complementares
+# Recursos complementares
 
 - Biblioteca random
 - Framework Flask
@@ -85,7 +85,7 @@ A pontuação máxima por categoria é de 9 pontos.
 - Manipulação do DOM
 - Drag and Drop
 
-## Estrutura do projeto
+# Estrutura do projeto
 
     MatchDev-Puzzle/
     ├── algoritmo/
@@ -102,7 +102,7 @@ A pontuação máxima por categoria é de 9 pontos.
     ├── .gitignore
     └── README.md
 
-## Como executar o projeto
+# Como executar o projeto
 
 É necessário possuir o Python instalado.
 
@@ -130,7 +130,7 @@ Acesse no navegador:
 
     http://127.0.0.1:5000
 
-## Limitações atuais
+# Limitações atuais
 
 A movimentação das peças foi desenvolvida para utilização
 com mouse em computadores.
@@ -138,7 +138,7 @@ com mouse em computadores.
 Os resultados são mantidos durante a sessão do navegador,
 sem armazenamento permanente em banco de dados.
 
-## Contexto acadêmico
+# Contexto acadêmico
 
 Universidade de Brasília - UnB
 
