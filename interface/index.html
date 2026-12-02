@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatchDev Puzzle</title>
+    <link rel="stylesheet" href="/style.css?v=4">
+</head>
+
+<body>
+
+    <header>
+        <h2>🧩 MatchDev <span>Puzzle</span></h2>
+    </header>
+
+    <main>
+
+        <!-- TELA INICIAL -->
+
+        <section class="inicio">
+
+            <h1>Aprenda Python, peça por peça!</h1>
+
+            <p>
+                Organize blocos de código, desenvolva
+                seu raciocínio lógico e aprenda
+                programação de forma divertida.
+            </p>
+
+            <button id="comecar">
+                Começar a jogar
+            </button>
+
+        </section>
+
+
+        <!-- ESCOLHA DO CONTEÚDO -->
+
+        <section id="conteudos" class="conteudos escondido">
+
+            <h1>Escolha seu conteúdo</h1>
+
+            <p>Qual assunto de Python você quer praticar?</p>
+
+            <div class="lista-conteudos">
+
+                <button class="cartao" data-conteudo="Variáveis e operações">
+                    🧮 Variáveis e operações
+                </button>
+
+                <button class="cartao" data-conteudo="Condicionais">
+                    🔀 Condicionais
+                </button>
+
+                <button class="cartao" data-conteudo="Repetições">
+                    🔁 Repetições
+                </button>
+
+            </div>
+
+            <button class="voltar" id="voltar-inicio">
+                Voltar ao início
+            </button>
+
+        </section>
+
+
+        <!-- ESCOLHA DA DIFICULDADE -->
+
+        <section id="dificuldades" class="conteudos escondido">
+
+            <h1>Escolha a dificuldade</h1>
+
+            <p id="conteudo-selecionado"></p>
+
+            <div class="lista-conteudos">
+
+                <button class="cartao dificuldade" data-dificuldade="Fácil">
+                    📘 Fácil
+                </button>
+
+                <button class="cartao dificuldade" data-dificuldade="Difícil">
+                    🧠 Difícil
+                </button>
+
+            </div>
+
+            <button class="voltar" id="voltar-conteudos">
+                Voltar
+            </button>
+
+        </section>
+
+
+        <!-- TELA DO DESAFIO -->
+
+        <section id="desafio" class="conteudos escondido">
+
+            <div class="painel-progresso">
+
+                <span id="contador-questoes">
+                    Questão 1 de 3
+                </span>
+
+                <span id="pontuacao-atual">
+                    ⭐ Pontuação: 0
+                </span>
+
+            </div>
+
+            <div class="barra-progresso">
+
+                <div id="progresso"></div>
+
+            </div>
+
+            <h1 id="titulo-desafio">Desafio</h1>
+
+            <p id="enunciado-desafio"></p>
+
+            <p class="instrucao">
+                Arraste as peças para organizar o código
+                na sequência correta.
+            </p>
+
+            <div id="pecas-desafio"></div>
+
+            <p id="tentativas">Tentativa 1 de 3</p>
+
+            <button id="verificar">
+                Verificar resposta
+            </button>
+
+            <div id="resultado" aria-live="polite"></div>
+
+            <button id="proximo" class="escondido">
+                Próxima questão
+            </button>
+
+            <button class="voltar" id="voltar-dificuldades">
+                Voltar
+            </button>
+
+        </section>
+
+
+        <!-- TELA DE RESULTADO FINAL -->
+
+        <section id="resultado-final" class="conteudos escondido">
+
+            <div class="trofeu">🏆</div>
+
+            <h1>Categoria concluída!</h1>
+
+            <p id="categoria-final"></p>
+
+            <div class="placar-final">
+
+                <h2 id="pontuacao-final">0 / 9</h2>
+
+                <p>Pontuação total</p>
+
+            </div>
+
+            <div class="estatisticas">
+
+                <div class="estatistica">
+
+                    <h2 id="total-acertos">0/3</h2>
+
+                    <p>Acertos</p>
+
+                </div>
+
+                <div class="estatistica">
+
+                    <h2 id="total-tentativas">0</h2>
+
+                    <p>Tentativas</p>
+
+                </div>
+
+                <div class="estatistica">
+
+                    <h2 id="percentual-final">0%</h2>
+
+                    <p>Pontuação percentual</p>
+
+                </div>
+
+            </div>
+
+            <p id="mensagem-final"></p>
+
+            <button id="reiniciar">
+                Jogar novamente
+            </button>
+
+            <button class="voltar" id="menu-principal">
+                Voltar ao menu principal
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="/puzzle.js?v=4"></script>
+
+</body>
+
+</html>

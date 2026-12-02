@@ -1,0 +1,436 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #121212;
+    color: #FFFFFF;
+    min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #181818;
+    padding: 25px 40px;
+    border-bottom: 1px solid #333333;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+header span {
+    color: #F97316;
+}
+
+
+/* TELA INICIAL */
+
+.inicio {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.inicio p {
+    max-width: 650px;
+    font-size: 19px;
+    color: #BBBBBB;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+
+/* BOTÕES */
+
+button {
+    background-color: #F97316;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #EA580C;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background-color: #444444;
+    color: #999999;
+    cursor: not-allowed;
+}
+
+
+/* TELAS DE CONTEÚDO */
+
+.conteudos {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.conteudos h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.conteudos p {
+    color: #BBBBBB;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* CARTÕES DE CONTEÚDO E DIFICULDADE */
+
+.lista-conteudos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.cartao {
+    width: 230px;
+    min-height: 140px;
+    background-color: #222222;
+    border: 1px solid #444444;
+    border-radius: 15px;
+    font-size: 19px;
+}
+
+.cartao:hover:not(:disabled) {
+    background-color: #292929;
+    border-color: #F97316;
+}
+
+
+/* BOTÕES DE VOLTAR */
+
+.voltar {
+    display: block;
+    margin: 35px auto 0;
+    background-color: transparent;
+    border: 1px solid #F97316;
+    color: #F97316;
+}
+
+.voltar:hover:not(:disabled) {
+    background-color: #F97316;
+    color: #FFFFFF;
+}
+
+
+/* PAINEL DE PROGRESSO */
+
+.painel-progresso {
+    max-width: 650px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+}
+
+#contador-questoes {
+    color: #BBBBBB;
+}
+
+#pontuacao-atual {
+    color: #F97316;
+    font-weight: bold;
+}
+
+
+/* BARRA DE PROGRESSO */
+
+.barra-progresso {
+    max-width: 650px;
+    height: 9px;
+    background-color: #333333;
+    border-radius: 20px;
+    margin: 0 auto 40px;
+    overflow: hidden;
+}
+
+#progresso {
+    width: 0%;
+    height: 100%;
+    background-color: #F97316;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* INSTRUÇÕES DO DESAFIO */
+
+.instrucao {
+    font-size: 14px;
+    color: #999999;
+}
+
+#enunciado-desafio {
+    max-width: 650px;
+    margin: 0 auto 20px;
+}
+
+
+/* ÁREA DAS PEÇAS */
+
+#pecas-desafio {
+    max-width: 650px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* PEÇAS DE CÓDIGO */
+
+.peca {
+    background-color: #252525;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    padding: 18px;
+    color: #FFFFFF;
+    font-family: Consolas, monospace;
+    font-size: 16px;
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    cursor: grab;
+    transition: background-color 0.2s;
+    user-select: none;
+}
+
+.peca:hover {
+    border-color: #F97316;
+    background-color: #303030;
+}
+
+.peca.arrastando {
+    opacity: 0.4;
+    border-color: #F97316;
+    cursor: grabbing;
+}
+
+.peca[draggable="false"] {
+    cursor: default;
+}
+
+
+/* CONTADOR DE TENTATIVAS */
+
+#tentativas {
+    color: #BBBBBB;
+    font-size: 15px;
+    margin: 25px 0;
+}
+
+
+/* FEEDBACK DA RESPOSTA */
+
+#resultado {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 15px;
+    font-size: 16px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#resultado:empty {
+    display: none;
+}
+
+
+/* PRÓXIMA QUESTÃO */
+
+#proximo {
+    display: block;
+    margin: 20px auto;
+    min-width: 220px;
+}
+
+
+/* TELA DE RESULTADO FINAL */
+
+#resultado-final {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.trofeu {
+    font-size: 70px;
+    margin-bottom: 25px;
+}
+
+#categoria-final {
+    font-size: 18px;
+    color: #BBBBBB;
+}
+
+
+/* PLACAR FINAL */
+
+.placar-final {
+    background-color: #222222;
+    border: 1px solid #F97316;
+    border-radius: 15px;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+}
+
+#pontuacao-final {
+    font-size: 60px;
+    color: #F97316;
+    margin-bottom: 10px;
+}
+
+.placar-final p {
+    margin-bottom: 0;
+}
+
+
+/* ESTATÍSTICAS */
+
+.estatisticas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+.estatistica {
+    background-color: #222222;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 25px 15px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.estatistica h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.estatistica p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+#total-acertos {
+    color: #22C55E;
+}
+
+#percentual-final {
+    color: #F97316;
+}
+
+
+/* MENSAGEM FINAL */
+
+#mensagem-final {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 35px auto;
+}
+
+
+/* JOGAR NOVAMENTE */
+
+#reiniciar {
+    min-width: 220px;
+}
+
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .inicio h1 {
+        font-size: 32px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+
+    .conteudos {
+        padding: 35px 15px;
+    }
+
+    .conteudos h1 {
+        font-size: 28px;
+    }
+
+    .cartao {
+        width: 100%;
+        max-width: 300px;
+        min-height: 100px;
+    }
+
+    .peca {
+        font-size: 13px;
+        padding: 15px;
+    }
+
+    .painel-progresso {
+        font-size: 13px;
+    }
+
+    #pontuacao-final {
+        font-size: 48px;
+    }
+
+    .estatistica {
+        min-width: 100px;
+        padding: 20px 10px;
+    }
+
+    .estatistica h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* OCULTAR TELAS E ELEMENTOS */
+
+.escondido {
+    display: none !important;
+}
