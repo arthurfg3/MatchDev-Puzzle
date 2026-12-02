@@ -1,478 +1,706 @@
+# MatchDev Puzzle - banco de 60 desafios
 
-desafios = [
-
-    # VARIÁVEIS E OPERAÇÕES - FÁCIL
-
-    {
-        "id": 1,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Fácil",
-        "titulo": "Dobro de um número",
-        "enunciado": "Organize o código para calcular o dobro de um número.",
-        "pecas": [
-            "numero = int(input())",
-            "dobro = numero * 2",
-            "print(dobro)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro recebemos o número. Depois calculamos "
-            "seu dobro e, por último, mostramos o resultado. "
-            "Não podemos utilizar uma variável antes de criá-la."
-        )
-    },
-
-    {
-        "id": 7,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Fácil",
-        "titulo": "Soma de dois números",
-        "enunciado": "Receba dois números inteiros e mostre a soma entre eles.",
-        "pecas": [
-            "a = int(input())",
-            "b = int(input())",
-            "soma = a + b",
-            "print(soma)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3],
-            [1, 0, 2, 3]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Os dois números devem ser recebidos antes da soma. "
-            "A ordem de leitura pode variar, pois a soma é "
-            "uma operação comutativa. Por último, usamos print."
-        )
-    },
-
-    {
-        "id": 8,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Fácil",
-        "titulo": "Conversão de medidas",
-        "enunciado": "Receba uma medida em metros e converta para centímetros.",
-        "pecas": [
-            "metros = float(input())",
-            "centimetros = metros * 100",
-            "print(centimetros)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Um metro possui 100 centímetros. Primeiro "
-            "recebemos a medida, multiplicamos por 100 "
-            "e mostramos o resultado."
-        )
-    },
-
-
-    # VARIÁVEIS E OPERAÇÕES - DIFÍCIL
-
-    {
-        "id": 2,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Difícil",
-        "titulo": "Média de três notas",
-        "enunciado": "Organize o código para calcular a média de três notas.",
-        "pecas": [
-            "nota1 = float(input())",
-            "nota2 = float(input())",
-            "nota3 = float(input())",
-            "media = (nota1 + nota2 + nota3) / 3",
-            "print(media)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4],
-            [0, 2, 1, 3, 4],
-            [1, 0, 2, 3, 4],
-            [1, 2, 0, 3, 4],
-            [2, 0, 1, 3, 4],
-            [2, 1, 0, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "As três notas precisam ser recebidas antes "
-            "do cálculo da média. A ordem de leitura pode "
-            "variar, desde que todas sejam definidas antes "
-            "de calcular e imprimir a média."
-        )
-    },
-
-    {
-        "id": 9,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Difícil",
-        "titulo": "Desconto em uma compra",
-        "enunciado": "Receba o preço de um produto e calcule seu valor final com desconto de 15%.",
-        "pecas": [
-            "preco = float(input())",
-            "desconto = preco * 0.15",
-            "valor_final = preco - desconto",
-            "print(valor_final)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro recebemos o preço original. "
-            "Depois calculamos 15% desse valor e "
-            "subtraímos o desconto do preço. "
-            "Por último, mostramos o valor final."
-        )
-    },
-
-    {
-        "id": 10,
-        "conteudo": "Variáveis e operações",
-        "dificuldade": "Difícil",
-        "titulo": "Conversão de tempo",
-        "enunciado": "Converta uma quantidade inteira de segundos não negativos em horas, minutos e segundos.",
-        "pecas": [
-            "total = int(input())",
-            "horas = total // 3600",
-            "resto = total % 3600",
-            "minutos = resto // 60",
-            "segundos = resto % 60",
-            "print(horas, minutos, segundos)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4, 5],
-            [0, 1, 2, 4, 3, 5],
-            [0, 2, 1, 3, 4, 5],
-            [0, 2, 1, 4, 3, 5],
-            [0, 2, 3, 1, 4, 5],
-            [0, 2, 3, 4, 1, 5],
-            [0, 2, 4, 1, 3, 5],
-            [0, 2, 4, 3, 1, 5]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O operador // realiza a divisão inteira. "
-            "O operador % calcula o resto da divisão. "
-            "Uma hora possui 3600 segundos e um minuto "
-            "possui 60 segundos. As operações podem variar "
-            "de ordem quando não dependem umas das outras."
-        )
-    },
-
-
-    # CONDICIONAIS - FÁCIL
-
-    {
-        "id": 3,
-        "conteudo": "Condicionais",
-        "dificuldade": "Fácil",
-        "titulo": "Verificar maioridade",
-        "enunciado": "Organize o código para verificar se uma pessoa é maior de idade.",
-        "pecas": [
-            "idade = int(input())",
-            "if idade >= 18:",
+desafios = [{'id': 1,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Dobro de um número',
+  'enunciado': 'Calcule o dobro de um inteiro.',
+  'pecas': ['numero = int(input())', 'dobro = numero * 2', 'print(dobro)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o número, multiplique por dois e imprima.'},
+ {'id': 7,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Soma de dois números',
+  'enunciado': 'Some dois inteiros.',
+  'pecas': ['a = int(input())', 'b = int(input())', 'soma = a + b', 'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3], [1, 0, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia ambos os valores antes da soma.'},
+ {'id': 8,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Conversão de medidas',
+  'enunciado': 'Converta metros em centímetros.',
+  'pecas': ['metros = float(input())', 'centimetros = metros * 100', 'print(centimetros)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Multiplique a medida por 100.'},
+ {'id': 19,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Triplo',
+  'enunciado': 'Calcule o triplo de um inteiro.',
+  'pecas': ['numero = int(input())', 'resultado = numero * 3', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 20,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Quadrado',
+  'enunciado': 'Calcule o quadrado de um inteiro.',
+  'pecas': ['numero = int(input())', 'resultado = numero ** 2', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 21,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Minutos em segundos',
+  'enunciado': 'Converta minutos inteiros em segundos.',
+  'pecas': ['minutos = int(input())', 'resultado = minutos * 60', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 22,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Quilômetros em metros',
+  'enunciado': 'Converta quilômetros inteiros em metros.',
+  'pecas': ['km = int(input())', 'resultado = km * 1000', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 23,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Sucessor',
+  'enunciado': 'Mostre o sucessor de um inteiro.',
+  'pecas': ['numero = int(input())', 'resultado = numero + 1', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 24,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Antecessor',
+  'enunciado': 'Mostre o antecessor de um inteiro.',
+  'pecas': ['numero = int(input())', 'resultado = numero - 1', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 25,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Fácil',
+  'titulo': 'Resto da divisão',
+  'enunciado': 'Mostre o resto da divisão de um inteiro por 5.',
+  'pecas': ['numero = int(input())', 'resultado = numero % 5', 'print(resultado)'],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Receba o valor, aplique a operação indicada e imprima o resultado.'},
+ {'id': 2,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Média de três notas',
+  'enunciado': 'Calcule a média de três notas.',
+  'pecas': ['nota1 = float(input())',
+            'nota2 = float(input())',
+            'nota3 = float(input())',
+            'media = (nota1 + nota2 + nota3) / 3',
+            'print(media)'],
+  'respostas_validas': [[0, 1, 2, 3, 4],
+                        [0, 2, 1, 3, 4],
+                        [1, 0, 2, 3, 4],
+                        [1, 2, 0, 3, 4],
+                        [2, 0, 1, 3, 4],
+                        [2, 1, 0, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia as três notas antes de calcular a média.'},
+ {'id': 9,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Desconto em uma compra',
+  'enunciado': 'Calcule o preço com desconto de 15%.',
+  'pecas': ['preco = float(input())',
+            'desconto = preco * 0.15',
+            'valor_final = preco - desconto',
+            'print(valor_final)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Calcule o desconto antes de subtraí-lo.'},
+ {'id': 10,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Conversão de tempo',
+  'enunciado': 'Converta segundos não negativos em horas, minutos e segundos.',
+  'pecas': ['total = int(input())',
+            'horas = total // 3600',
+            'resto = total % 3600',
+            'minutos = resto // 60',
+            'segundos = resto % 60',
+            'print(horas, minutos, segundos)'],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5],
+                        [0, 1, 2, 4, 3, 5],
+                        [0, 2, 1, 3, 4, 5],
+                        [0, 2, 1, 4, 3, 5],
+                        [0, 2, 3, 1, 4, 5],
+                        [0, 2, 3, 4, 1, 5],
+                        [0, 2, 4, 1, 3, 5],
+                        [0, 2, 4, 3, 1, 5]],
+  'max_tentativas': 3,
+  'explicacao': 'Use divisão inteira e resto.'},
+ {'id': 26,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Juros simples',
+  'enunciado': 'Leia um capital e calcule o montante após 3 meses a 2% ao mês.',
+  'pecas': ['capital = float(input())',
+            'juros = capital * 0.02 * 3',
+            'montante = capital + juros',
+            'print(montante)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Calcule os juros sobre o capital e some ao valor inicial.'},
+ {'id': 27,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Preço com imposto',
+  'enunciado': 'Leia o preço e acrescente imposto de 12%.',
+  'pecas': ['preco = float(input())',
+            'imposto = preco * 0.12',
+            'total = preco + imposto',
+            'print(total)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Calcule o imposto antes do total.'},
+ {'id': 28,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Área do círculo',
+  'enunciado': 'Leia um raio e calcule a área usando pi = 3.14.',
+  'pecas': ['raio = float(input())',
+            'quadrado = raio ** 2',
+            'area = 3.14 * quadrado',
+            'print(area)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Eleve o raio ao quadrado e multiplique por pi.'},
+ {'id': 29,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Celsius para Fahrenheit',
+  'enunciado': 'Converta Celsius para Fahrenheit.',
+  'pecas': ['celsius = float(input())',
+            'produto = celsius * 9',
+            'parte = produto / 5',
+            'fahrenheit = parte + 32',
+            'print(fahrenheit)'],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Multiplique por nove, divida por cinco e some 32.'},
+ {'id': 30,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Troco',
+  'enunciado': 'Leia o preço e depois o pagamento. Mostre o troco.',
+  'pecas': ['preco = float(input())',
+            'pagamento = float(input())',
+            'troco = pagamento - preco',
+            'print(troco)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'A ordem das entradas importa: preço antes do pagamento.'},
+ {'id': 31,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Média ponderada',
+  'enunciado': 'Leia duas notas, com pesos 2 e 3 respectivamente.',
+  'pecas': ['a = float(input())',
+            'b = float(input())',
+            'soma = a * 2 + b * 3',
+            'media = soma / 5',
+            'print(media)'],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Multiplique cada nota pelo peso e divida pela soma dos pesos.'},
+ {'id': 32,
+  'conteudo': 'Variáveis e operações',
+  'dificuldade': 'Difícil',
+  'titulo': 'Consumo de combustível',
+  'enunciado': 'Leia distância em km e depois litros positivos; calcule km/L.',
+  'pecas': ['distancia = float(input())',
+            'litros = float(input())',
+            'consumo = distancia / litros',
+            'print(consumo)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Divida a distância pelo volume de combustível.'},
+ {'id': 3,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Verificar maioridade',
+  'enunciado': 'Verifique se a idade é pelo menos 18.',
+  'pecas': ['idade = int(input())',
+            'if idade >= 18:',
             "    print('Maior de idade')",
-            "else:",
-            "    print('Menor de idade')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro recebemos a idade. Depois, o if "
-            "verifica se ela é maior ou igual a 18. "
-            "O else trata os demais casos. "
-            "A indentação define quais instruções "
-            "pertencem a cada bloco."
-        )
-    },
-
-    {
-        "id": 11,
-        "conteudo": "Condicionais",
-        "dificuldade": "Fácil",
-        "titulo": "Par ou ímpar",
-        "enunciado": "Receba um número inteiro e descubra se ele é par ou ímpar.",
-        "pecas": [
-            "numero = int(input())",
-            "if numero % 2 == 0:",
+            'else:',
+            "    print('Menor de idade')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 11,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Par ou ímpar',
+  'enunciado': 'Classifique um inteiro pela paridade.',
+  'pecas': ['numero = int(input())',
+            'if numero % 2 == 0:',
             "    print('Par')",
-            "else:",
-            "    print('Impar')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O operador % calcula o resto da divisão. "
-            "Se o resto da divisão por 2 for igual a zero, "
-            "o número é par. Caso contrário, é ímpar."
-        )
-    },
-
-    {
-        "id": 12,
-        "conteudo": "Condicionais",
-        "dificuldade": "Fácil",
-        "titulo": "Aprovado ou reprovado",
-        "enunciado": "Verifique se um aluno foi aprovado considerando a nota mínima 5.",
-        "pecas": [
-            "nota = float(input())",
-            "if nota >= 5:",
+            'else:',
+            "    print('Impar')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 12,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Aprovado ou reprovado',
+  'enunciado': 'A nota mínima para aprovação é 5.',
+  'pecas': ['nota = float(input())',
+            'if nota >= 5:',
             "    print('Aprovado')",
-            "else:",
-            "    print('Reprovado')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro recebemos a nota do aluno. "
-            "Se ela for maior ou igual a 5, o aluno "
-            "está aprovado. Caso contrário, está reprovado."
-        )
-    },
-
-
-    # CONDICIONAIS - DIFÍCIL
-
-    {
-        "id": 4,
-        "conteudo": "Condicionais",
-        "dificuldade": "Difícil",
-        "titulo": "Maior de dois números",
-        "enunciado": "Organize o código para mostrar o maior de dois números.",
-        "pecas": [
-            "a = int(input())",
-            "b = int(input())",
-            "if a > b:",
-            "    print(a)",
-            "else:",
-            "    print(b)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4, 5],
-            [1, 0, 2, 3, 4, 5]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Os dois números precisam ser definidos antes "
-            "da comparação. O if verifica se a é maior "
-            "que b. Caso contrário, o else mostra b. "
-            "Se forem iguais, mostrar b também é válido."
-        )
-    },
-
-    {
-        "id": 13,
-        "conteudo": "Condicionais",
-        "dificuldade": "Difícil",
-        "titulo": "Classificação de notas",
-        "enunciado": "Classifique uma nota: excelente a partir de 9, aprovado a partir de 5 e reprovado abaixo de 5.",
-        "pecas": [
-            "nota = float(input())",
-            "if nota >= 9:",
+            'else:',
+            "    print('Reprovado')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 33,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Temperatura',
+  'enunciado': 'Classifique temperatura a partir de 30 como Quente.',
+  'pecas': ['temp = float(input())',
+            'if temp >= 30:',
+            "    print('Quente')",
+            'else:',
+            "    print('Nao quente')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 34,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Limite de velocidade',
+  'enunciado': 'Verifique se a velocidade supera 80.',
+  'pecas': ['vel = float(input())',
+            'if vel > 80:',
+            "    print('Acima')",
+            'else:',
+            "    print('Dentro')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 35,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Estoque',
+  'enunciado': 'Verifique se há unidades disponíveis.',
+  'pecas': ['estoque = int(input())',
+            'if estoque > 0:',
+            "    print('Disponivel')",
+            'else:',
+            "    print('Indisponivel')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 36,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Múltiplo de três',
+  'enunciado': 'Verifique se um inteiro é múltiplo de três.',
+  'pecas': ['n = int(input())', 'if n % 3 == 0:', "    print('Sim')", 'else:', "    print('Nao')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 37,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Senha numérica',
+  'enunciado': 'Verifique se a senha inteira é 1234.',
+  'pecas': ['senha = int(input())',
+            'if senha == 1234:',
+            "    print('Aceita')",
+            'else:',
+            "    print('Negada')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 38,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Frete grátis',
+  'enunciado': 'Compras a partir de 100 têm frete grátis.',
+  'pecas': ['valor = float(input())',
+            'if valor >= 100:',
+            "    print('Gratis')",
+            'else:',
+            "    print('Pago')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 39,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Fácil',
+  'titulo': 'Número zero',
+  'enunciado': 'Verifique se um inteiro é zero.',
+  'pecas': ['n = int(input())',
+            'if n == 0:',
+            "    print('Zero')",
+            'else:',
+            "    print('Nao zero')"],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia o valor, avalie a condição e execute apenas o bloco correspondente.'},
+ {'id': 4,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Maior de dois números',
+  'enunciado': 'Mostre o maior de dois inteiros.',
+  'pecas': ['a = int(input())',
+            'b = int(input())',
+            'if a > b:',
+            '    print(a)',
+            'else:',
+            '    print(b)'],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5], [1, 0, 2, 3, 4, 5]],
+  'max_tentativas': 3,
+  'explicacao': 'Compare os valores após a leitura.'},
+ {'id': 13,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Classificação de notas',
+  'enunciado': 'Excelente a partir de 9, aprovado a partir de 5, reprovado abaixo de 5.',
+  'pecas': ['nota = float(input())',
+            'if nota >= 9:',
             "    print('Excelente')",
-            "elif nota >= 5:",
+            'elif nota >= 5:',
             "    print('Aprovado')",
-            "else:",
-            "    print('Reprovado')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4, 5, 6]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Devemos verificar primeiro se a nota é maior "
-            "ou igual a 9. Caso contrário, o elif verifica "
-            "se ela é maior ou igual a 5. O else trata "
-            "as notas restantes. A ordem das condições "
-            "é importante para evitar classificações erradas."
-        )
-    },
-
-    {
-        "id": 14,
-        "conteudo": "Condicionais",
-        "dificuldade": "Difícil",
-        "titulo": "Positivo, negativo ou zero",
-        "enunciado": "Classifique um número inteiro como positivo, negativo ou zero.",
-        "pecas": [
-            "numero = int(input())",
-            "if numero > 0:",
+            'else:',
+            "    print('Reprovado')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 14,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Positivo, negativo ou zero',
+  'enunciado': 'Classifique um inteiro pelo sinal.',
+  'pecas': ['numero = int(input())',
+            'if numero > 0:',
             "    print('Positivo')",
-            "elif numero < 0:",
+            'elif numero < 0:',
             "    print('Negativo')",
-            "else:",
-            "    print('Zero')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4, 5, 6]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O if verifica se o número é maior que zero. "
-            "O elif verifica se ele é menor que zero. "
-            "Se nenhuma dessas condições for verdadeira, "
-            "o número é igual a zero."
-        )
-    },
-
-
-    # REPETIÇÕES - FÁCIL
-
-    {
-        "id": 5,
-        "conteudo": "Repetições",
-        "dificuldade": "Fácil",
-        "titulo": "Contagem de 1 até 5",
-        "enunciado": "Organize o código para imprimir os números de 1 até 5.",
-        "pecas": [
-            "for numero in range(1, 6):",
-            "    print(numero)"
-        ],
-        "respostas_validas": [
-            [0, 1]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O for percorre os números gerados pelo range. "
-            "O range(1, 6) gera os valores de 1 até 5, "
-            "pois o limite final não é incluído. "
-            "O print deve ficar indentado dentro do laço."
-        )
-    },
-
-    {
-        "id": 15,
-        "conteudo": "Repetições",
-        "dificuldade": "Fácil",
-        "titulo": "Tabuada de um número",
-        "enunciado": "Receba um número e mostre os resultados de sua multiplicação por 1 até 10.",
-        "pecas": [
-            "numero = int(input())",
-            "for i in range(1, 11):",
-            "    resultado = numero * i",
-            "    print(resultado)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro recebemos o número. O for percorre "
-            "os valores de 1 até 10. Em cada repetição, "
-            "multiplicamos o número pelo valor de i "
-            "e mostramos o resultado."
-        )
-    },
-
-    {
-        "id": 16,
-        "conteudo": "Repetições",
-        "dificuldade": "Fácil",
-        "titulo": "Contagem regressiva",
-        "enunciado": "Organize o código para contar de 5 até 1 e depois mostrar a palavra Fim.",
-        "pecas": [
-            "for numero in range(5, 0, -1):",
-            "    print(numero)",
-            "print('Fim')"
-        ],
-        "respostas_validas": [
-            [0, 1, 2]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O terceiro argumento do range define o passo. "
-            "Utilizamos -1 para realizar uma contagem "
-            "decrescente. A mensagem Fim deve ficar "
-            "fora do laço para aparecer apenas uma vez."
-        )
-    },
-
-
-    # REPETIÇÕES - DIFÍCIL
-
-    {
-        "id": 6,
-        "conteudo": "Repetições",
-        "dificuldade": "Difícil",
-        "titulo": "Soma dos números de 1 até 10",
-        "enunciado": "Organize o código para calcular a soma dos números de 1 até 10.",
-        "pecas": [
-            "soma = 0",
-            "for numero in range(1, 11):",
-            "    soma = soma + numero",
-            "print(soma)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Primeiro inicializamos a variável soma com zero. "
-            "Depois, o for percorre os números de 1 até 10. "
-            "A cada repetição, adicionamos o número à soma. "
-            "Por último, mostramos o resultado, que será 55."
-        )
-    },
-
-    {
-        "id": 17,
-        "conteudo": "Repetições",
-        "dificuldade": "Difícil",
-        "titulo": "Contagem de números pares",
-        "enunciado": "Conte quantos números pares existem entre 1 e 20.",
-        "pecas": [
-            "contador = 0",
-            "for numero in range(1, 21):",
-            "    if numero % 2 == 0:",
-            "        contador = contador + 1",
-            "print(contador)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "Inicializamos o contador com zero. "
-            "O for percorre os números de 1 até 20. "
-            "O if verifica se cada número é par. "
-            "Quando a condição é verdadeira, aumentamos "
-            "o contador. O resultado final será 10."
-        )
-    },
-
-    {
-        "id": 18,
-        "conteudo": "Repetições",
-        "dificuldade": "Difícil",
-        "titulo": "Fatorial de um número",
-        "enunciado": "Receba um número inteiro não negativo e calcule seu fatorial.",
-        "pecas": [
-            "numero = int(input())",
-            "fatorial = 1",
-            "for i in range(1, numero + 1):",
-            "    fatorial = fatorial * i",
-            "print(fatorial)"
-        ],
-        "respostas_validas": [
-            [0, 1, 2, 3, 4],
-            [1, 0, 2, 3, 4]
-        ],
-        "max_tentativas": 3,
-        "explicacao": (
-            "O fatorial é o produto dos números inteiros "
-            "positivos até o número informado. Inicializamos "
-            "o acumulador com 1, pois ele é o elemento neutro "
-            "da multiplicação. O for realiza as multiplicações "
-            "e o print mostra o resultado final."
-        )
-    }
-]
+            'else:',
+            "    print('Zero')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 40,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Faixa etária',
+  'enunciado': 'Classifique idade não negativa: criança abaixo de 12, adolescente abaixo de 18, '
+               'adulto nos demais casos.',
+  'pecas': ['idade = int(input())',
+            'if idade < 12:',
+            "    print('Crianca')",
+            'elif idade < 18:',
+            "    print('Adolescente')",
+            'else:',
+            "    print('Adulto')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 41,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Faixa de preço',
+  'enunciado': 'Barato abaixo de 50, médio abaixo de 100, caro nos demais casos.',
+  'pecas': ['preco = float(input())',
+            'if preco < 50:',
+            "    print('Barato')",
+            'elif preco < 100:',
+            "    print('Medio')",
+            'else:',
+            "    print('Caro')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 42,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Temperatura em faixas',
+  'enunciado': 'Frio abaixo de 15, ameno abaixo de 30, quente nos demais casos.',
+  'pecas': ['temp = float(input())',
+            'if temp < 15:',
+            "    print('Frio')",
+            'elif temp < 30:',
+            "    print('Ameno')",
+            'else:',
+            "    print('Quente')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 43,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Classificação de velocidade',
+  'enunciado': 'Lenta abaixo de 40, normal até 80, rápida acima de 80.',
+  'pecas': ['vel = float(input())',
+            'if vel < 40:',
+            "    print('Lenta')",
+            'elif vel <= 80:',
+            "    print('Normal')",
+            'else:',
+            "    print('Rapida')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 44,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Nível de estoque',
+  'enunciado': 'Crítico abaixo de 5, baixo abaixo de 20, suficiente nos demais casos.',
+  'pecas': ['estoque = int(input())',
+            'if estoque < 5:',
+            "    print('Critico')",
+            'elif estoque < 20:',
+            "    print('Baixo')",
+            'else:',
+            "    print('Suficiente')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 45,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Faixa de pontuação',
+  'enunciado': 'Ouro a partir de 90, prata a partir de 70, bronze nos demais casos.',
+  'pecas': ['pontos = int(input())',
+            'if pontos >= 90:',
+            "    print('Ouro')",
+            'elif pontos >= 70:',
+            "    print('Prata')",
+            'else:',
+            "    print('Bronze')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 46,
+  'conteudo': 'Condicionais',
+  'dificuldade': 'Difícil',
+  'titulo': 'Desconto por faixa',
+  'enunciado': 'Desconto de 20% a partir de 200, 10% a partir de 100, sem desconto nos demais '
+               'casos.',
+  'pecas': ['valor = float(input())',
+            'if valor >= 200:',
+            "    print('20%')",
+            'elif valor >= 100:',
+            "    print('10%')",
+            'else:',
+            "    print('Sem desconto')"],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5, 6]],
+  'max_tentativas': 3,
+  'explicacao': 'Use if, elif e else para selecionar uma única classificação.'},
+ {'id': 5,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Contagem de 1 até 5',
+  'enunciado': 'Imprima os números de 1 a 5.',
+  'pecas': ['for numero in range(1, 6):', '    print(numero)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O limite final do range não é incluído.'},
+ {'id': 15,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Tabuada de um número',
+  'enunciado': 'Mostre os produtos de um inteiro por 1 a 10.',
+  'pecas': ['numero = int(input())',
+            'for i in range(1, 11):',
+            '    resultado = numero * i',
+            '    print(resultado)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Calcule e imprima cada produto dentro do laço.'},
+ {'id': 16,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Contagem regressiva',
+  'enunciado': 'Conte de 5 a 1 e depois mostre Fim.',
+  'pecas': ['for numero in range(5, 0, -1):', '    print(numero)', "print('Fim')"],
+  'respostas_validas': [[0, 1, 2]],
+  'max_tentativas': 3,
+  'explicacao': 'Use passo negativo e deixe a mensagem final fora do laço.'},
+ {'id': 47,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Pares até dez',
+  'enunciado': 'Imprima os pares de 2 a 10.',
+  'pecas': ['for i in range(2, 11, 2):', '    print(i)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 48,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Ímpares até nove',
+  'enunciado': 'Imprima os ímpares de 1 a 9.',
+  'pecas': ['for i in range(1, 10, 2):', '    print(i)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 49,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Quadrados',
+  'enunciado': 'Imprima os quadrados de 1 a 5.',
+  'pecas': ['for i in range(1, 6):', '    print(i ** 2)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 50,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Múltiplos de três',
+  'enunciado': 'Imprima os cinco primeiros múltiplos positivos de três.',
+  'pecas': ['for i in range(1, 6):', '    print(i * 3)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 51,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Mensagem repetida',
+  'enunciado': 'Imprima Python três vezes.',
+  'pecas': ['for i in range(3):', "    print('Python')"],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 52,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Contagem de zero',
+  'enunciado': 'Imprima os inteiros de 0 a 9.',
+  'pecas': ['for i in range(10):', '    print(i)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 53,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Fácil',
+  'titulo': 'Dobros em sequência',
+  'enunciado': 'Imprima os dobros dos números de 1 a 6.',
+  'pecas': ['for i in range(1, 7):', '    print(i * 2)'],
+  'respostas_validas': [[0, 1]],
+  'max_tentativas': 3,
+  'explicacao': 'O range define as repetições; o print indentado executa a cada volta.'},
+ {'id': 6,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Soma dos números de 1 até 10',
+  'enunciado': 'Calcule a soma de 1 a 10.',
+  'pecas': ['soma = 0', 'for numero in range(1, 11):', '    soma = soma + numero', 'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Inicialize o acumulador, some dentro do laço e imprima ao final.'},
+ {'id': 17,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Contagem de números pares',
+  'enunciado': 'Conte os pares de 1 a 20.',
+  'pecas': ['contador = 0',
+            'for numero in range(1, 21):',
+            '    if numero % 2 == 0:',
+            '        contador = contador + 1',
+            'print(contador)'],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Incremente apenas quando o resto por dois for zero.'},
+ {'id': 18,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Fatorial de um número',
+  'enunciado': 'Calcule o fatorial de um inteiro não negativo.',
+  'pecas': ['numero = int(input())',
+            'fatorial = 1',
+            'for i in range(1, numero + 1):',
+            '    fatorial = fatorial * i',
+            'print(fatorial)'],
+  'respostas_validas': [[0, 1, 2, 3, 4], [1, 0, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Inicialize o produto com um e multiplique a cada repetição.'},
+ {'id': 54,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Soma dos pares',
+  'enunciado': 'Some os pares de 2 a 20.',
+  'pecas': ['soma = 0', 'for i in range(2, 21, 2):', '    soma += i', 'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Acumule os valores pares e imprima depois do laço.'},
+ {'id': 55,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Soma de quadrados',
+  'enunciado': 'Some os quadrados de 1 a 5.',
+  'pecas': ['soma = 0', 'for i in range(1, 6):', '    soma += i ** 2', 'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Some o quadrado de cada número.'},
+ {'id': 56,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Produto de ímpares',
+  'enunciado': 'Multiplique os ímpares de 1 a 9.',
+  'pecas': ['produto = 1', 'for i in range(1, 10, 2):', '    produto *= i', 'print(produto)'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Comece com um e multiplique cada ímpar.'},
+ {'id': 57,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Soma de cinco entradas',
+  'enunciado': 'Leia cinco inteiros e mostre a soma.',
+  'pecas': ['soma = 0',
+            'for i in range(5):',
+            '    numero = int(input())',
+            '    soma += numero',
+            'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3, 4]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia e acumule dentro do laço.'},
+ {'id': 58,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Contar positivos',
+  'enunciado': 'Leia cinco inteiros e conte os positivos.',
+  'pecas': ['contador = 0',
+            'for i in range(5):',
+            '    numero = int(input())',
+            '    if numero > 0:',
+            '        contador += 1',
+            'print(contador)'],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5]],
+  'max_tentativas': 3,
+  'explicacao': 'Leia cada número e incremente apenas se positivo.'},
+ {'id': 59,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Contagem com while',
+  'enunciado': 'Imprima os números de 1 a 5 usando while.',
+  'pecas': ['i = 1', 'while i <= 5:', '    print(i)', '    i += 1'],
+  'respostas_validas': [[0, 1, 2, 3]],
+  'max_tentativas': 3,
+  'explicacao': 'Atualize o contador após imprimir para evitar laço infinito.'},
+ {'id': 60,
+  'conteudo': 'Repetições',
+  'dificuldade': 'Difícil',
+  'titulo': 'Soma com while',
+  'enunciado': 'Some os números de 1 a 5 usando while.',
+  'pecas': ['i = 1', 'soma = 0', 'while i <= 5:', '    soma += i', '    i += 1', 'print(soma)'],
+  'respostas_validas': [[0, 1, 2, 3, 4, 5], [1, 0, 2, 3, 4, 5]],
+  'max_tentativas': 3,
+  'explicacao': 'Inicialize contador e soma; acumule antes de incrementar.'}]
